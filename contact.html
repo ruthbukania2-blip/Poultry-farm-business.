@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us - Bukania Ruth's Poultry Farm</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    body { 
+      font-family: 'Poppins', sans-serif; 
+      line-height: 1.7; 
+      color: #333; 
+    }
+    .navbar { 
+      background: linear-gradient(135deg, #2e8b57, #3cb371); 
+    }
+    footer { 
+      background-color: #1a3c2e; 
+    }
+    .accessibility-btn { 
+      font-size: 1.1rem; 
+    }
+  </style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold fs-4" href="index.html" aria-label="Bukania Ruth's Poultry Farm - Home">
+        <i class="fas fa-feather-alt me-2"></i> Bukania Ruth's Poultry
+      </a>
+      <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-label="Toggle navigation menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+          <li class="nav-item"><a class="nav-link active" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+</header>
+
+<main class="container my-5 pt-5">
+  <h1 class="text-center mb-5" style="color: #2e8b57;">Contact Us</h1>
+  
+  <div class="row g-5">
+    <!-- Contact Form -->
+    <div class="col-lg-7">
+      <form>
+        <div class="mb-3">
+          <label class="form-label">Full Name</label>
+          <input type="text" class="form-control" placeholder="Enter your full name" aria-label="Full Name">
+        </div>
+        <div class="mb-3">
+          <label class="form-label">Email Address</label>
+          <input type="email" class="form-control" placeholder="your@email.com" aria-label="Email Address">
+        </div>
+        <div class="mb-3">
+          <label class="form-label">Phone Number</label>
+          <input type="tel" class="form-control" placeholder="+256 7XX XXX XXX" aria-label="Phone Number">
+        </div>
+        <div class="mb-3">
+          <label class="form-label">Message</label>
+          <textarea class="form-control" rows="6" placeholder="How can we help you today?"></textarea>
+        </div>
+        <button type="submit" class="btn btn-success btn-lg px-5">Send Message</button>
+      </form>
+    </div>
+
+    <!-- Contact Info & Map -->
+    <div class="col-lg-5">
+      <div class="bg-light p-4 rounded-4 mb-4">
+        <h5><i class="fas fa-map-marker-alt text-success"></i> Our Location</h5>
+        <p>Kampala, Uganda</p>
+
+        <h5 class="mt-4"><i class="fas fa-phone text-success"></i> Call Us</h5>
+        <p>+256 744 236 101</p>
+
+        <h5 class="mt-4"><i class="fas fa-envelope text-success"></i> Email Us</h5>
+        <p>ruthbukania2@gmail.com</p>
+      </div>
+
+      <iframe src="https://maps.google.com/maps?q=kampala&t=&z=13&ie=UTF8&iwloc=&output=embed" 
+              class="w-100 rounded-4 shadow" 
+              height="320" 
+              allowfullscreen="" 
+              loading="lazy"
+              aria-label="Google map showing farm location in Kampala">
+      </iframe>
+    </div>
+  </div>
+</main>
+
+<!-- ACCESSIBILITY BUTTON -->
+<div class="container text-center my-5">
+  <button onclick="readPage()" class="btn btn-outline-success btn-lg accessibility-btn px-5 py-3 shadow" aria-label="Read contact page aloud">
+    <i class="fas fa-volume-up"></i> Read Page Aloud
+  </button>
+</div>
+
+<!-- FOOTER -->
+<footer class="text-white py-5">
+  <div class="container">
+    <div class="row">
+      <div class="col-md-6 mb-4">
+        <h5><i class="fas fa-feather-alt"></i> Bukania Ruth's Poultry Farm</h5>
+        <p>Providing fresh and healthy poultry products to families across Uganda.</p>
+      </div>
+      <div class="col-md-3 mb-4">
+        <h6>Contact Information</h6>
+        <p>
+          <i class="fas fa-phone"></i> +256 744 236 101<br>
+          <i class="fas fa-envelope"></i> ruthbukania2@gmail.com
+        </p>
+      </div>
+      <div class="col-md-3 mb-4">
+        <h6>Quick Links</h6>
+        <a href="index.html" class="text-white d-block mb-1">Home</a>
+        <a href="about.html" class="text-white d-block mb-1">About</a>
+        <a href="services.html" class="text-white d-block mb-1">Services</a>
+        <a href="contact.html" class="text-white d-block">Contact</a>
+      </div>
+    </div>
+    <hr class="my-4">
+    <div class="text-center">
+      <p>&copy; 2023 Bukania Ruth's Poultry Farm. All Rights Reserved | Kampala, Uganda</p>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+// Accessibility Function for Contact Page
+function readPage() {
+  const message = new SpeechSynthesisUtterance(`
+    You are on the Contact Us page of Bukania Ruth's Poultry Farm. 
+    Our phone number is +256 744 236 101. 
+    Our email is ruthbukania2 at gmail dot com. 
+    We are located in Kampala, Uganda. 
+    Please fill the form or call us if you want to place an order.
+  `);
+  message.lang = 'en-US';
+  message.rate = 0.92;
+  speechSynthesis.cancel();
+  speechSynthesis.speak(message);
+}
+</script>
+</body>
+</html>
